@@ -1,0 +1,60 @@
+.active {
+    background-color: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+#card {
+    background-color: white;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 40px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+body {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#bill-amount {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    text-align: center;
+    
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#calculate-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    width: 150px;
+    padding: 20px;
+}
+#calculate-btn:hover {
+    background-color: #007BFF;
+    color: white;
+}
+#tip-15, #tip-18, #tip-20, #tip-25 {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+}   
+#tip-15:hover, #tip-18:hover, #tip-20:hover, #tip-25:hover {
+    background-color: darkgray;
+    color: white;
+}
+#total-amount, #tip-amount {
+    font-size: 18px;
+    margin-top: 20px;
+    color: darkgreen;
+}
